@@ -4,7 +4,7 @@ session_start();
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Boutique en ligne</title>
+    <title>K'PURE</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +20,7 @@ session_start();
         </nav>
     </header>
     <main>
-        <h1>Bienvenue dans notre boutique en ligne</h1>
+        <h1>Bienvenue à la boutique de K'PURE</h1>
     </main>
 </body>
 </html>
